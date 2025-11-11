@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://gaiwol.github.io/gaiwol/sitemap.txt
